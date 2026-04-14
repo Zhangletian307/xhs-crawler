@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Output data
+xhs_data/
+data/
+*.png
+*.json
+!package.json
+!package-lock.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Cookie / secrets
+/tmp/xhs-state.json
+xhs-state.json
+.env
+.env.local

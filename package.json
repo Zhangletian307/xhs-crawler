@@ -1,0 +1,27 @@
+{
+  "name": "xhs-crawler",
+  "version": "1.0.0",
+  "description": "基于 Playwright 的小红书自动化采集工具包，支持推荐流、关键词搜索和步进式控制",
+  "main": "scripts/feed_crawl.js",
+  "scripts": {
+    "login": "node scripts/login.js",
+    "feed": "node scripts/feed_crawl.js",
+    "search": "node scripts/search_crawl.js",
+    "controller": "node scripts/controller.js"
+  },
+  "keywords": [
+    "xiaohongshu",
+    "crawler",
+    "playwright",
+    "scraper",
+    "automation"
+  ],
+  "author": "zhangwenhao",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.51.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
