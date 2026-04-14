@@ -1,4 +1,4 @@
-# 小红书智能采集助手 (Xiaohongshu Crawler)
+# 小红书调研助手 .skill
 
 基于 Playwright + Edge/Chromium 的小红书自动化采集工具包。支持扫码登录、推荐流刷取、关键词搜索采集、步进式远程控制四种核心能力。
 
@@ -146,7 +146,7 @@ echo '{"action":"exit"}' > xhs_command.json
 ## 项目结构
 
 ```
-xhs-crawler/
+小红书调研助手 .skill/
 ├── scripts/
 │   ├── login.js        # 扫码登录
 │   ├── feed_crawl.js   # 推荐流采集
